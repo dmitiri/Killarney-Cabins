@@ -1,0 +1,32 @@
+
+
+
+/*       Font/Typeface       */
+@font-face {
+    font-family: myFont; /* set name */
+    src: url(RedHatDisplay-ExtraBold.ttf); /* url of the font */
+    font-weight: bold;
+  }
+
+/*       Welcome to Header       */
+h1 {
+text-align: center
+
+}
+
+* {
+    font-family: myFont;
+}
+
+
+
+
+body {
+margin 0;
+}
+
+
+
+.nav {
+    background-color: #7E7E5C;
+}
